@@ -1,0 +1,13 @@
+Name: Priya Desai
+Title: Product Manager
+Summary: Product leader with expertise in product strategy, customer research, and cross-functional delivery.
+
+Skills:
+- Product discovery, roadmap planning
+- Stakeholder engagement, agile ceremonies
+- Metrics, OKRs, user adoption
+
+Experience:
+- Managed the development of HR tools for hiring teams.
+- Defined requirements for candidate shortlisting and ATS integration.
+- Worked with engineering teams to ship analytics dashboards.

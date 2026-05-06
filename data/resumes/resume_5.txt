@@ -1,0 +1,13 @@
+Name: Sameer Rao
+Title: Talent Acquisition Specialist
+Summary: Recruiting specialist with strong background in sourcing, screening, and shortlisting candidates for technical roles.
+
+Skills:
+- Talent sourcing, interview coordination
+- ATS tools, candidate evaluation
+- Stakeholder communication, hiring metrics
+
+Experience:
+- Coordinated hiring for engineering and product teams.
+- Built candidate scorecards and recruiter-facing dashboards.
+- Supported resume automation and interview prioritization.

@@ -1,0 +1,9 @@
+Position: Senior Software Engineer
+
+We are looking for a Senior Software Engineer to join our HR systems team. The ideal candidate will design and implement scalable web applications, build automated workflows for candidate shortlisting, and contribute to data pipelines that support recruiter decision-making.
+
+Requirements:
+- 5+ years of backend development in Python or JavaScript
+- Experience building web applications with REST APIs
+- Familiarity with cloud services and database systems
+- Strong communication and collaboration with cross-functional teams

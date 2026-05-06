@@ -1,0 +1,15 @@
+Name: Maya Patel
+Title: Software Engineer
+Summary: Experienced full-stack engineer with 6 years developing scalable web applications and microservices.
+
+Skills:
+- Python, JavaScript, TypeScript
+- React, Node.js, Django
+- SQL, PostgreSQL, MongoDB
+- Cloud: GCP, AWS
+- Testing: Pytest, Jest
+
+Experience:
+- Built an applicant tracking dashboard for HR using React and Flask.
+- Implemented search and ranking features for candidate profiles.
+- Led a migration of legacy systems into Kubernetes.

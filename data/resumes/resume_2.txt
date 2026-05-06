@@ -1,0 +1,14 @@
+Name: Arjun Singh
+Title: Data Scientist
+Summary: Data scientist focused on machine learning, NLP, and analytics for business decision support.
+
+Skills:
+- Python, R, SQL
+- scikit-learn, TensorFlow, PyTorch
+- NLP, text classification, information retrieval
+- Data visualization: Tableau, Power BI
+
+Experience:
+- Developed resume parsing and candidate matching models.
+- Built pipelines to score applicant suitability against job requirements.
+- Presented insights to product and recruitment teams.

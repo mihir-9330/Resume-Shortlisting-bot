@@ -1,0 +1,14 @@
+Name: Rina Mehta
+Title: Software Engineering Manager
+Summary: Engineering leader with experience building teams and delivering end-to-end hiring automation solutions.
+
+Skills:
+- Team leadership, mentoring, hiring process design
+- Python, Flask, REST APIs
+- Candidate screening, workflow optimization
+- Cloud deployment, CI/CD
+
+Experience:
+- Oversaw development of recruitment analytics and candidate matching engines.
+- Introduced automation for resume parsing and interview scheduling.
+- Partnered with HR to define role competency frameworks.
